@@ -1,3 +1,5 @@
+<img width="708" height="365" alt="image" src="https://github.com/user-attachments/assets/d53e49e6-aac5-4156-b8ee-dbc5a9a6e41f" />
+
 # 🔍 Multi-Platform Price Tracker & Deal Alert Bot
 
 Track product prices across top e-commerce platforms like **Amazon, Wayfair, and Lowe's** using **Bright Data**, and send automated **AI-generated Telegram alerts** when the best deals are found.
